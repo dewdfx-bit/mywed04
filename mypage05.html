@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* css : flex เป็นวิธีหนึ่งที่ใช้ในการจีด Layer */
+        /* คือการจัดวาง Element ของเว็บในแนวนอน กับแนวตั้ง (1-dimension) */
+        #container {
+            background-color: aqua;
+            padding-bottom: 10px;
+        }
+
+        #container ul {
+            display: flex;
+            flex-direction: row;
+            /*row ,colum */
+            gap: 20px;
+            justify-content: center;
+        }
+
+        li {
+            list-style: none;
+        }
+        #home :hover{
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <ul>
+            <Li id="Home">Home</Li>
+            <Li>About</Li>
+            <Li>contact</Li>
+            <Li>Register</Li>
+            <Li>Loing</Li>
+        </ul>
+
+    </div>
+</body>
+
+</html>
